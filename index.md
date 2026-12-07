@@ -6,7 +6,7 @@ RealLifeCorp ("we", "us", "our") develops and publishes the mobile game **Bubble
 
 BubbleGames is designed to be privacy-respecting: it has no advertising, no analytics or tracking SDKs, and no user accounts of its own. The App itself runs on no server of ours. The only information we can see is anonymous purchase information held by RevenueCat, described under "Purchase information" below, plus anything you choose to send us: an email, or, if you connect it, your RLRPG account, described under "Connecting an RLRPG account".
 
-If you have any questions about this policy, contact us at **reallifecorpo@gmail.com**.
+If you have any questions about this policy, contact us at **support@bubblegames.ca**.
 
 ---
 
@@ -161,7 +161,7 @@ We do not knowingly collect personal information from children. The App has no a
 
 In-app purchases are subject to the parental authentication controls provided by the app store.
 
-If you are a parent or guardian and you believe a child has provided personal information in a way not described here, please contact us at **reallifecorpo@gmail.com** and we will address it.
+If you are a parent or guardian and you believe a child has provided personal information in a way not described here, please contact us at **support@bubblegames.ca** and we will address it.
 
 ---
 
@@ -199,4 +199,4 @@ We may update this Privacy Policy from time to time. When we do, we will revise 
 ## Contact
 
 RealLifeCorp
-Email: **reallifecorpo@gmail.com**
+Email: **support@bubblegames.ca**
