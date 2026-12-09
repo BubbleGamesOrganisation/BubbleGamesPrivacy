@@ -13,7 +13,7 @@ If you have any questions about this policy, contact us at **support@bubblegames
 ## Summary
 
 - We do **not** show advertising.
-- We do **not** use analytics or tracking SDKs.
+- We do **not** use analytics or tracking SDKs. The only statistic we keep is which game the Premium purchase screen was opened from, for adult players only (see below).
 - The App has **no user accounts of its own**. Adult players can optionally connect an account from **RLRPG**, another app made by RealLifeCorp, to earn experience points there. Nothing is sent to RLRPG unless you connect.
 - BubbleGames is played on several phones placed side by side. To do that, your device shares a small amount of information with the other phones **over your local Wi-Fi network only**: your username, your chosen player colour, your screen's physical measurements, and a random identifier for your device. This is peer-to-peer on the local network. It does not travel over the internet and it does not reach us.
 - While you are hosting a game, your device also **announces the game name to your whole local network** so that nearby phones can find it. Any device on the same Wi-Fi can see that announcement.
